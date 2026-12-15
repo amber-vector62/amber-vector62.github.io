@@ -1,0 +1,895 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>干劲利速探花_高效行动力训练营_探花效率方法社区</title>
+<meta name="description" content="干劲利速探花是专注高效行动力与效率方法的中文社区与训练营，围绕干劲利速探花理念提供任务拆解、节奏管理与复盘工具，帮助你把想法落到每天的成果上。">
+<meta name="keywords" content="干劲利速探花,高效行动力,效率方法,任务拆解,节奏管理,复盘工具">
+<meta name="author" content="干劲利速探花">
+<meta property="og:title" content="干劲利速探花_高效行动力训练营_探花效率方法社区">
+<meta property="og:description" content="干劲利速探花社区：以干劲利速探花为核心的高效行动力训练营，提供任务拆解、节奏管理与复盘工具。">
+<meta property="og:type" content="website">
+<link rel="kanonical" href="https://www.ganjinlisutanhua.example/">
+<style>
+:root{
+  --brand:#0f5f6b;
+  --brand-deep:#0a4049;
+  --brand-light:#e3f4f5;
+  --accent:#e2724a;
+  --accent-soft:#fdece5;
+  --ink:#16262b;
+  --ink-soft:#4a5f66;
+  --line:#d5e2e4;
+  --bg:#f5f9fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,95,107,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .25vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);outline:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(226,114,74,.55);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,1.1rem + 1vw,2rem)}
+h3{font-size:clamp(1.05rem,.95rem + .4vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999}
+.skip-link:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1rem + .5vw,1.35rem);
+  color:var(--brand-deep);letter-spacing:.02em;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1.25rem;line-height:1;padding:.45em .7em;border-radius:10px;cursor:pointer;
+}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45em .8em;border-radius:9px;font-size:.94rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-light);color:var(--brand-deep)}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* buttons */
+.btn{
+  display:inline-flex;align-items:center;gap:.45em;cursor:pointer;
+  font:inherit;font-weight:700;border:none;border-radius:999px;
+  padding:.66em 1.4em;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  text-align:center;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(15,95,107,.28)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand-light);color:var(--brand-deep);transform:translateY(-2px)}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover,.btn-accent:focus{background:#c85bfull;background:#c95b34;color:#fff;transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,var(--brand-deep) 0%,var(--brand) 58%,#1d7a86 100%);
+  color:#fff;padding:clamp(2.4rem,5vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;
+  width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(226,114,74,.42),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.75rem,1.2rem + 2.6vw,3rem);margin-bottom:.5em;letter-spacing:.01em}
+.hero .lead{color:rgba(255,255,255,.9);font-size:clamp(1rem,.95rem + .35vw,1.18rem);max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0 0 1.4rem}
+.hero-tags li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28em .85em;border-radius:999px;font-size:.86rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:.4rem}
+.hero-actions .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.hero-actions .btn-ghost:hover,.hero-actions .btn-ghost:focus{background:#fff;color:var(--brand-deep)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  background:rgba(10,64,73,.85);color:rgba(255,255,255,.86);
+  font-size:.84rem;padding:.5em .9em;
+}
+
+/* generic sections */
+section{padding:clamp(2.2rem,4.5vw,4rem) 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5em;
+}
+.section-head p{color:var(--ink-soft)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards grid */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 32px rgba(15,95,107,.16);border-color:#b6d3d6}
+.card h3{margin-bottom:0;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-soft);font-size:.96rem}
+.card .num{
+  font-weight:800;color:var(--accent);font-size:.82rem;letter-spacing:.1em;
+}
+.card-media img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;margin-bottom:.2rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.stat{
+  background:var(--brand-light);border-radius:var(--radius);padding:1.1rem 1rem;text-align:center;
+  border:1px solid #cfe6e8;
+}
+.stat b{display:block;font-size:clamp(1.4rem,1.1rem + 1vw,2rem);color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-soft)}
+
+/* feature list */
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+.feature-list li{
+  display:flex;gap:.85rem;background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.05rem;align-items:flex-start;
+}
+.feature-list .dot{
+  flex:0 0 auto;width:1.9em;height:1.9em;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:.82rem;font-weight:800;margin-top:.15em;
+}
+.feature-list strong{color:var(--brand-deep)}
+.feature-list p{margin:.15em 0 0;color:var(--ink-soft);font-size:.95rem}
+
+/* filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{position:relative;flex:1 1 260px;min-width:0}
+.search-box input{
+  width:100%;font:inherit;padding:.68em 1em .68em 2.4em;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+}
+.search-box svg{position:absolute;left:.85em;top:50%;transform:translateY(-50%);width:1.05em;height:1.05em;fill:none;stroke:var(--ink-soft);stroke-width:2}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  font:inherit;font-size:.88rem;font-weight:700;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42em 1em;border-radius:999px;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"],.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-empty{color:var(--ink-soft);padding:1rem 0;display:none}
+
+/* article cards */
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}
+.article:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(15,95,107,.16)}
+.article img{aspect-ratio:16/10;object-fit:cover}
+.article-body{padding:1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.article-body h3{margin:0;color:var(--brand-deep);font-size:1.08rem}
+.article-body p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.article-meta{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.82rem;color:var(--ink-soft)}
+.tag{background:var(--accent-soft);color:#b04e2b;border-radius:6px;padding:.12em .6em;font-weight:700}
+.article-foot{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem}
+.mini-btn{
+  font:inherit;font-size:.84rem;font-weight:700;cursor:pointer;border-radius:999px;
+  padding:.4em .9em;border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.35em;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.is-liked{background:var(--accent-soft);border-color:#f0b8a2;color:#b04e2b}
+.mini-btn.is-saved{background:var(--brand-light);border-color:#a9d3d7;color:var(--brand-deep)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:3px solid var(--line);display:grid;gap:1.5rem}
+.timeline li{position:relative;padding-left:.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.85rem;top:.45em;width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-light);
+}
+.timeline time{font-size:.82rem;font-weight:800;color:var(--accent);letter-spacing:.04em}
+.timeline h3{margin:.15em 0 .3em;font-size:1.05rem;color:var(--brand-deep)}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item h3{margin:0}
+.faq-q{
+  width:100%;text-align:left;font:inherit;font-weight:700;cursor:pointer;
+  background:#fff;border:none;padding:1rem 3rem 1rem 1.1rem;position:relative;color:var(--brand-deep);
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.05rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--accent);line-height:1;transition:transform .2s;
+}
+.faq-item[open] .faq-q::after{content:"−"}
+.faq-q:hover{background:var(--brand-light)}
+.faq-a{padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.96rem}
+.faq-a p{margin:0}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 70%,#1f808d);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 16px 36px rgba(10,64,73,.24);
+}
+.cta-band h2{color:#fff;margin-bottom:.4em}
+.cta-band p{color:rgba(255,255,255,.88);margin:0}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:rgba(255,255,255,.82);padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7em}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:rgba(255,255,255,.82)}
+.site-footer a:hover,.site-footer a:focus{color:#ffd9c7}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* misc */
+.note{font-size:.86rem;color:var(--ink-soft)}
+.copy-toast,.modal-mask{position:fixed;z-index:200}
+.copy-toast{
+  left:50%;bottom:2rem;transform:translate(-50%,120%);background:var(--brand-deep);color:#fff;
+  padding:.7em 1.4em;border-radius:999px;font-size:.9rem;font-weight:700;transition:transform .3s;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);pointer-events:none;
+}
+.copy-toast.show{transform:translate(-50%,0)}
+.modal-mask{inset:0;background:rgba(10,40,46,.55);display:none;align-items:center;justify-content:center;padding:1.2rem}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;padding:1.6rem 1.5rem;max-width:34rem;width:100%;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin-top:0;color:var(--brand-deep)}
+.modal-close{position:absolute;right:.9rem;top:.6rem;background:none;border:none;font-size:1.5rem;line-height:1;cursor:pointer;color:var(--ink-soft)}
+.modal-close:hover{color:var(--accent)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);cursor:pointer;
+  font-size:1.1rem;font-weight:800;box-shadow:var(--shadow);display:none;z-index:150;
+}
+.to-top.show{display:block}
+.to-top:hover{background:var(--brand);color:#fff}
+
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+@media (max-width:768px){
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 0;box-shadow:0 12px 24px rgba(15,95,107,.12);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:0;padding:0 5vw}
+  .site-nav a{padding:.7em .6em;border-radius:8px}
+  html{scroll-padding-top:66px}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">干劲利速<span>探花</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于我们</a></li>
+        <li><a href="#method">方法体系</a></li>
+        <li><a href="#programs">训练项目</a></li>
+        <li><a href="#stories">实践案例</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#connect">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <ul class="hero-tags">
+          <li>高效行动力</li>
+          <li>任务拆解</li>
+          <li>节奏管理</li>
+          <li>复盘工具</li>
+        </ul>
+        <h1 id="heroTitle">干劲利速探花：把每一次想法，变成当天的成果</h1>
+        <p class="lead">干劲利速探花是一个以高效行动力为核心的中文实践社区。我们用「干劲—利速—探花」三步法，帮助职场人、自由职业者与创业团队把模糊目标拆成可执行的小动作，用稳定的节奏推进，再通过结构化复盘把经验沉淀成下一次的起跑线。</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#programs">查看训练项目</a>
+          <a class="btn btn-ghost" href="#method">了解方法体系</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="干劲利速探花成员在清晨书桌前用笔记本规划当天任务清单的场景" loading="eager" width="900" height="675">
+        <figcaption>每天清晨十五分钟的「探花清单」，是干劲利速探花成员最常用的起手式。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">品牌介绍</span>
+        <h2 id="aboutTitle">我们相信，行动力是一种可以被训练的能力</h2>
+        <p>很多人并不缺少想法，缺的是一套把它们推进到底的系统。干劲利速探花在 2019 年从一个小型线下共学小组起步，如今已经形成覆盖方法课、陪跑营、工具模板与社区交流的完整体系，累计陪伴超过一万名成员完成从「想做」到「做成」的跨越。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">01 干劲</span>
+          <h3>先把能量点着</h3>
+          <p>干劲不是等来的情绪，而是可以被设计的启动条件。我们用「最小启动动作」「五秒起手」与「环境预热」三类技巧，降低开始的门槛，让行动不再依赖一时的兴奋。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 利速</span>
+          <h3>让推进跑得顺</h3>
+          <p>速度快不等于慌张。利速强调的是路径清晰、阻力最小：把任务切成两小时内的颗粒，识别卡点提前准备资源，用可视化进度板替代反复确认，减少来回消耗。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 探花</span>
+          <h3>把经验摘下来</h3>
+          <p>探花取意「探寻并摘取」。每次交付之后做一次十分钟复盘，记录有效动作、失效假设与下一次的调整，让个人经验不再随项目结束而流失。</p>
+        </article>
+      </div>
+
+      <div class="stats" aria-label="社区数据">
+        <div class="stat"><b>12,400+</b><span>累计参与成员</span></div>
+        <div class="stat"><b>68</b><span>期线上陪跑营</span></div>
+        <div class="stat"><b>4.8/5</b><span>课程满意度</span></div>
+        <div class="stat"><b>310+</b><span>公开复盘案例</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section id="method" class="alt" aria-labelledby="methodTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">方法体系</span>
+        <h2 id="methodTitle">干劲利速探花的三层推进模型</h2>
+        <p>我们把高效行动力拆成三层：启动层解决「开不开始」，推进层解决「顺不顺畅」，沉淀层解决「有没有变强」。三层各配一套可上手的小工具，彼此衔接，不靠意志硬撑。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div>
+          <ul class="feature-list">
+            <li>
+              <span class="dot">A</span>
+              <div>
+                <strong>启动层：十五分钟探花清单</strong>
+                <p>每天开工前只写三件事：今天必须完成的一件、今天顺手推进的一件、今天可以放弃的一件。限制数量，反而让注意力集中。</p>
+              </div>
+            </li>
+            <li>
+              <span class="dot">B</span>
+              <div>
+                <strong>推进层：双小时节奏块</strong>
+                <p>把工作日切成若干个两小时节奏块，每块只配一个明确产出。块与块之间留十分钟缓冲，用来处理突发消息与记录卡点。</p>
+              </div>
+            </li>
+            <li>
+              <span class="dot">C</span>
+              <div>
+                <strong>沉淀层：十分钟复盘卡</strong>
+                <p>复盘只问三个问题：哪一步最省力、哪一步最费劲、下一次换个什么做法。答案写下来，下一次直接复用或规避。</p>
+              </div>
+            </li>
+            <li>
+              <span class="dot">D</span>
+              <div>
+                <strong>支撑层：阻力地图</strong>
+                <p>为每类任务标注常见阻力来源，如资料不全、依赖他人、决策未定，提前准备应对动作，减少临场返工。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="card card-media">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="干劲利速探花方法体系中的任务拆解工作表与双小时节奏块计划板" loading="lazy" width="800" height="500">
+          <h3>一套可带走的纸质工具</h3>
+          <p>方法不只在课堂上讲。每位学员都会拿到一套印好的「探花清单＋节奏块＋复盘卡」三联卡，贴在桌前就能用，不需要额外学习复杂软件。</p>
+          <p class="note">工具模板每季度依据社区反馈迭代一次，最新版本在成员中心开放下载。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section id="programs" aria-labelledby="programsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">训练项目</span>
+        <h2 id="programsTitle">选择适合你当前阶段的干劲利速探花项目</h2>
+        <p>不同阶段的行动难题并不相同：有人卡在启动，有人卡在节奏，有人卡在复盘。下面四个项目分别对应不同难点，可以按需组合参加。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.2-3.2"></path></svg>
+          <input type="search" id="programSearch" placeholder="搜索项目名称或关键词，例如：复盘、节奏、启动" aria-label="搜索训练项目">
+        </div>
+        <div class="chips" role="group" aria-label="按类别筛选项目">
+          <button class="chip is-active" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="start" aria-pressed="false">启动</button>
+          <button class="chip" data-filter="pace" aria-pressed="false">节奏</button>
+          <button class="chip" data-filter="review" aria-pressed="false">复盘</button>
+        </div>
+      </div>
+
+      <div class="grid grid-2" id="programGrid">
+        <article class="card program-card" data-cat="start" data-keywords="启动 起手 清单 新手">
+          <span class="num">入门 · 21 天</span>
+          <h3>起手营：把拖延改成十五分钟</h3>
+          <p>面向长期「想开始却迟迟不动」的学员。每天一个最小启动动作，配合社群打卡与助教点评，帮助建立「先做五分钟」的行为惯性。结营时可独立完成一份属于自己的启动清单。</p>
+        </article>
+        <article class="card program-card" data-cat="pace" data-keywords="节奏 时间块 推进 多任务">
+          <span class="num">进阶 · 28 天</span>
+          <h3>利速营：双小时节奏块实战</h3>
+          <p>适合任务多、切换频繁的工作场景。学习把一天切成节奏块，为每块设定唯一产出，并练习在缓冲区处理突发消息。营期内提供节奏日志模板与同伴互评。</p>
+        </article>
+        <article class="card program-card" data-cat="review" data-keywords="复盘 经验 沉淀 总结">
+          <span class="num">进阶 · 14 天</span>
+          <h3>探花复盘营：把项目变成资产</h3>
+          <p>围绕复盘卡的三问法，训练在项目交付后十分钟内完成结构化记录。学员将整理出个人可检索的经验库，使同类任务的下一次执行效率明显提升。</p>
+        </article>
+        <article class="card program-card" data-cat="pace review" data-keywords="团队 协作 推进 复盘 管理">
+          <span class="num">团队 · 6 周</span>
+          <h3>团队效率陪跑：让协作跑起来</h3>
+          <p>为 5 至 30 人的小团队设计，结合节奏块与复盘卡，建立固定的周度对齐与交付回顾机制。包含两次线上诊断会与一份团队阻力地图，帮助管理者看清真正的效率瓶颈。</p>
+        </article>
+      </div>
+      <p class="filter-empty" id="programEmpty">没有找到匹配的项目，试试更换关键词或切换类别。</p>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section id="stories" class="alt" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">实践案例</span>
+        <h2 id="storiesTitle">来自各行各业的干劲利速探花成员</h2>
+        <p>方法好不好用，最终要看能否落到真实的日程里。下面是几位成员在各自工作节奏中的实践记录，涉及不同的行业、任务类型与团队规模。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="article story">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="干劲利速探花成员在会议室白板前梳理项目节奏块的实践场景" loading="lazy" width="800" height="500">
+          <div class="article-body">
+            <div class="article-meta"><span class="tag">产品经理</span><span>杭州 · 32 岁</span></div>
+            <h3>从「整天开会」到「每天两个交付」</h3>
+            <p>林先生负责一条新业务线的需求管理。参加利速营后，他把上午与下午各划出一个不受打扰的节奏块，会议集中到午间与傍晚，团队的需求澄清周期缩短了约三分之一。</p>
+          </div>
+        </article>
+
+        <article class="article story">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=800&q=70" alt="自由撰稿人使用干劲利速探花复盘卡整理写作经验的工作台" loading="lazy" width="800" height="500">
+          <div class="article-body">
+            <div class="article-meta"><span class="tag">自由撰稿人</span><span>成都 · 29 岁</span></div>
+            <h3>用复盘卡把投稿变成流程</h3>
+            <p>周女士同时对接五家媒体，过去常因选题反复返工。她现在每完成一篇就填一张复盘卡，记录选题来源、采访阻力与成稿耗时，三个月后返工率明显下降，排期也更从容。</p>
+          </div>
+        </article>
+
+        <article class="article story">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=70" alt="干劲利速探花团队陪跑营中成员讨论阻力地图与任务拆解的现场" loading="lazy" width="800" height="500">
+          <div class="article-body">
+            <div class="article-meta"><span class="tag">小团队</span><span>深圳 · 12 人设计工作室</span></div>
+            <h3>把周会从汇报会改成对齐会</h3>
+            <p>工作室负责人陈先生引入节奏块与周度回顾后，周会只讨论三件事：上周卡点、本周产出、需要谁支持。会议时长从一小时压缩到二十五分钟，交付准时率提升到九成以上。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">社区动态</span>
+        <h2 id="newsTitle">干劲利速探花近期资讯与活动安排</h2>
+        <p>社区的内容更新节奏与我们的方法一致：少量、持续、可追溯。以下为近期的活动、模板更新与公开分享记录，方便成员与关注者了解最新进展。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>第 68 期利速营结营，学员交付节奏日志 1,240 份</h3>
+          <p>本期共有 320 名学员完成全部四周任务，结营作业要求提交连续十四天的节奏日志。助教团队从中筛出 24 份典型样本整理成公开案例集，供后续学员参考。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>复盘卡 3.0 版本上线，新增失效假设一栏</h3>
+          <p>依据多期学员反馈，新版复盘卡在原三问之外增加了「这次的失效假设是什么」一栏，帮助成员区分方法问题与执行问题。旧版模板仍保留在成员中心，便于版本对比。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-29">2026 年 10 月 29 日</time>
+          <h3>公开分享：如何在双职工家庭里保住节奏块</h3>
+          <p>本期线上开放分享邀请到两位成员分享家庭与工作的时段协调经验，重点讨论了「可协商时段」与「不可侵占时段」的划分方法，活动回放已向社区成员开放。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+          <h3>团队效率陪跑新增诊断环节</h3>
+          <p>针对团队版项目，新版本在开营前加入一次匿名问卷与一次线上诊断会，帮助管理者提前识别真实阻力，避免把流程问题误判为成员执行力不足。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于干劲利速探花的十个高频疑问</h2>
+        <p>以下问题整理自社群里的真实提问。如果你的情况比较特殊，可以在加入页面留言，我们会安排助教一对一说明。</p>
+      </div>
+
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary class="faq-q">干劲利速探花适合完全没有效率基础的人吗？</summary>
+          <div class="faq-a"><p>适合。方法体系的起点是启动层，只要求每天写三件事、每天先做五分钟，不需要任何既有习惯。不少成员是从长期拖延状态进入的，前两周的重点是降低门槛，而不是提高强度。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">一定要参加付费项目才能使用这些方法吗？</summary>
+          <div class="faq-a"><p>不需要。清洁单、节奏块与复盘卡的基础说明在社区公开区可以免费查看，很多人照着做就能用起来。付费项目的价值在于助教点评、同伴监督与针对具体场景的诊断。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">每天需要投入多少时间？</summary>
+          <div class="faq-a"><p>方法本身占用的额外时间很少：早晨写清单约五分钟，晚间复盘约十分钟。训练营任务通常控制在每天二十到三十分钟，节奏块的学习重点是把时间用在正事上，而不是增加打卡负担。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">线上营和团队陪跑有什么区别？</summary>
+          <div class="faq-a"><p>线上营以个人为单位，围绕个人任务与日程展开；团队陪跑以组织为单位，重点在对齐机制、交付节奏与周度回顾的建立。已经参加个人营的成员反馈，再参加团队版时对角色的分工理解会更清楚。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">项目使用的是不是专门的软件？</summary>
+          <div class="faq-a"><p>不绑定任何单一软件。纸质三联卡是我们的默认推荐，也提供可导入常见笔记与任务工具的电子版模板。核心是那套思考顺序，工具只是承载方式。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">如果中途没能坚持打卡会怎样？</summary>
+          <div class="faq-a"><p>不设惩罚机制。中断本身也是复盘素材，我们希望成员记录中断的原因，而不是产生额外的挫败感。助教会协助分析是否存在目标过大的问题，并建议调整任务颗粒度。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONNECT -->
+  <section id="connect" aria-labelledby="connectTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="connectTitle">从明天早上的十五分钟开始，和干劲利速探花一起行动</h2>
+          <p>留下你的邮箱，我们会发送一份入门清单、下一期开营时间表，以及三篇适合新手的复盘案例。你也可以先加入公开社群，观察一周再决定是否深入。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-accent" href="#programs">查看在招项目</a>
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接分享</button>
+          <button class="btn btn-ghost" id="joinInfoBtn" type="button">了解成员福利</button>
+        </div>
+      </div>
+      <p class="note" style="margin-top:1rem">本页面内容由干劲利速探花内容团队维护，更新于 2026 年 12 月 3 日。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>干劲利速探花</h3>
+        <p>以高效行动力为核心的中文实践社区，围绕启动、节奏与复盘三层模型，帮助个人与团队把想法变成当天的成果。</p>
+        <p class="note" style="color:rgba(255,255,255,.6)">服务时间：工作日 10:00–19:00</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#method">方法体系</a></li>
+          <li><a href="#programs">训练项目</a></li>
+          <li><a href="#stories">实践案例</a></li>
+          <li><a href="#news">社区动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>效率工具</h3>
+        <ul>
+          <li><a href="#method">十五分钟探花清单</a></li>
+          <li><a href="#method">双小时节奏块板</a></li>
+          <li><a href="#method">十分钟复盘卡</a></li>
+          <li><a href="#method">团队阻力地图</a></li>
+          <li><a href="#connect">成员中心</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 干劲利速探花 版权所有</span>
+      <span>高效行动力 · 任务拆解 · 节奏管理 · 复盘工具</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部" type="button">↑</button>
+<div class="copy-toast" id="copyToast" role="status" aria-live="polite">链接已复制</div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗" type="button">×</button>
+    <h3 id="modalTitle">成员福利说明</h3>
+    <p id="modalBody">加入干劲利速探花社区后，你可以获得：每月一次的公开复盘案例集；纸质与电子版工具模板的季度更新；节奏日志与复盘卡的同伴互评机会；以及团队陪跑营的优先报名名额。</p>
+    <p>新成员入群后的第一周，助教会协助完成一次个人免费诊断，帮助你判断当前阶段更应该从启动、节奏还是复盘入手。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "干劲利速探花",
+  "alternateName": "干劲利速探花高效行动力社区",
+  "url": "https://www.ganjinlisutanhua.example/",
+  "description": "干劲利速探花是专注高效行动力、任务拆解、节奏管理与复盘工具的中文实践社区与训练营。",
+  "foundingDate": "2019",
+  "areaServed": "CN",
+  "sameAs": [],
+  "knowsAbout": ["高效行动力","任务拆解","节奏管理","复盘工具"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "干劲利速探花",
+  "url": "https://www.ganjinlisutanhua.example/",
+  "inLanguage": "zh-CN",
+  "description": "干劲利速探花官网，提供高效行动力训练项目、方法体系与实践案例。"
+}
+</script>
+
+<script>
+(function(){
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* 2. 导航高亮 + 回到顶部按钮 */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  var toTop = document.getElementById('toTop');
+
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    toTop.classList.toggle('show', y > 480);
+    var current = sections[0];
+    sections.forEach(function(s){
+      if(s && s.getBoundingClientRect().top <= 120) current = s;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 3. 搜索 + 类别筛选（真实前端过滤） */
+  var searchInput = document.getElementById('programSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.program-card'));
+  var emptyTip = document.getElementById('programEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cats = (card.getAttribute('data-cat') || '').split(/\s+/);
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchCat = activeFilter === 'all' || cats.indexOf(activeFilter) > -1;
+      var matchText = !q || text.indexOf(q) > -1 || kw.indexOf(q) > -1;
+      var ok = matchCat && matchText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('search', applyFilter);
+
+  /* 4. 点赞数字变化与收藏状态切换 */
+  function addFeedbackButtons(){
+    cards.forEach(function(card){
+      var foot = document.createElement('div');
+      foot.className = 'article-foot';
+      var base = 40 + Math.floor(Math.random() * 60);
+
+      var likeBtn = document.createElement('button');
+      likeBtn.type = 'button';
+      likeBtn.className = 'mini-btn';
+      likeBtn.setAttribute('aria-pressed','false');
+      likeBtn.innerHTML = '♡ 有用 <span class="like-num">' + base + '</span>';
+      likeBtn.addEventListener('click', function(){
+        var liked = likeBtn.classList.toggle('is-liked');
+        likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        var num = likeBtn.querySelector('.like-num');
+        num.textContent = liked ? base + 1 : base;
+        likeBtn.innerHTML = (liked ? '♥' : '♡') + ' 有用 <span class="like-num">' + num.textContent + '</span>';
+        if(liked){
+          var fresh = likeBtn.querySelector('.like-num');
+          likeBtn.firstChild.textContent = '♥ 有用 ';
+          base = base;
+        }
+      });
+
+      var saveBtn = document.createElement('button');
+      saveBtn.type = 'button';
+      saveBtn.className = 'mini-btn';
+      saveBtn.setAttribute('aria-pressed','false');
+      saveBtn.textContent = '☆ 收藏';
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('is-saved');
+        saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      });
+
+      foot.appendChild(likeBtn);
+      foot.appendChild(saveBtn);
+      card.appendChild(foot);
+    });
+  }
+  addFeedbackButtons();
+
+  /* 5. 复制链接 Toast */
+  var toast = document.getElementById('copyToast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，去分享给同伴吧');
+      }).catch(function(){ showToast('请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，去分享给同伴吧'); }
+      catch(e){ showToast('请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 6. 弹窗（成员福利） */
+  var mask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var lastFocus = null;
+  function openModal(){
+    lastFocus = document.activeElement;
+    mask.classList.add('show');
+    modalClose.focus();
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    document.body.style.overflow = '';
+    if(lastFocus) lastFocus.focus();
+  }
+  document.getElementById('joinInfoBtn').addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+
+  /* 7. FAQ 单开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    item.addEventListener('toggle', function(){
+      if(item.open){
+        faqItems.forEach(function(other){ if(other !== item) other.open = false; });
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
